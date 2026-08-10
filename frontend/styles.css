@@ -1,0 +1,157 @@
+:root {
+  --paper: #FBF8F0;
+  --rule-blue: #C7D3E8;
+  --margin-red: #C24C3D;
+  --ink: #1F2A44;
+  --ink-soft: #4C5670;
+  --gold: #D9A441;
+  --correct-green: #2F7A4F;
+  font-family: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  background-image:
+    linear-gradient(var(--rule-blue) 1px, transparent 1px);
+  background-size: 100% 34px;
+  background-position: 0 96px;
+  color: var(--ink);
+  min-height: 100vh;
+}
+
+.masthead {
+  border-bottom: 3px solid var(--ink);
+  padding: 20px 24px 14px;
+  background: var(--paper);
+}
+.masthead-inner { display: flex; align-items: baseline; gap: 12px; }
+.ruled-mark {
+  font-family: "Snell Roundhand", "Bradley Hand", cursive;
+  font-size: 34px;
+  color: var(--margin-red);
+  transform: rotate(-2deg);
+  display: inline-block;
+}
+.masthead-sub {
+  font-size: 13px;
+  color: var(--ink-soft);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.page { max-width: 720px; margin: 0 auto; padding: 32px 24px 80px; }
+
+.page-title {
+  font-size: 28px;
+  margin: 0 0 4px;
+  border-left: 4px solid var(--margin-red);
+  padding-left: 12px;
+}
+.page-hint { color: var(--ink-soft); margin: 0 0 24px 16px; font-size: 15px; }
+
+.view[hidden] { display: none; }
+
+.card {
+  background: #FFFFFFcc;
+  border: 1px solid var(--rule-blue);
+  border-radius: 4px;
+  padding: 20px;
+  margin-bottom: 18px;
+  box-shadow: 0 1px 0 rgba(31,42,68,0.05);
+}
+.card-title { margin: 0 0 14px; font-size: 18px; color: var(--ink); }
+
+label { display: block; margin-bottom: 14px; font-size: 14px; color: var(--ink-soft); }
+input, select, textarea {
+  width: 100%;
+  font-family: inherit;
+  font-size: 15px;
+  padding: 9px 10px;
+  margin-top: 5px;
+  border: 1px solid var(--rule-blue);
+  border-radius: 3px;
+  background: var(--paper);
+  color: var(--ink);
+}
+textarea { resize: vertical; }
+
+.btn-primary {
+  background: var(--ink);
+  color: var(--paper);
+  border: none;
+  padding: 11px 20px;
+  font-size: 15px;
+  font-family: inherit;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.btn-primary:hover { background: var(--margin-red); }
+.btn-link {
+  background: none; border: none; color: var(--ink-soft);
+  font-family: inherit; font-size: 14px; cursor: pointer; padding: 0 0 16px;
+}
+
+.profile-grid { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+.profile-chip {
+  border: 1px solid var(--ink);
+  border-radius: 3px;
+  padding: 10px 16px;
+  cursor: pointer;
+  background: var(--paper);
+}
+.profile-chip:hover { border-color: var(--margin-red); }
+.profile-chip .chip-sub { display: block; font-size: 12px; color: var(--ink-soft); }
+
+.status-line { font-size: 13px; color: var(--ink-soft); min-height: 18px; margin: 8px 0; }
+
+/* ---- Question / answer cards ---- */
+.question-card { border-left: 3px solid var(--gold); }
+.question-marks { float: right; font-size: 12px; color: var(--ink-soft); }
+.answer-controls { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+.answer-controls button { font-family: inherit; padding: 7px 12px; border: 1px solid var(--ink); background: var(--paper); border-radius: 3px; cursor: pointer; }
+.answer-controls button.recording { background: var(--margin-red); color: white; border-color: var(--margin-red); }
+
+@media (max-width: 480px) {
+  .page { padding: 20px 14px 60px; }
+  .page-title { font-size: 22px; }
+  .masthead { padding: 14px 16px 10px; }
+  .ruled-mark { font-size: 26px; }
+  .masthead-sub { display: none; }
+  .answer-controls button, .btn-primary { padding: 12px 16px; min-height: 44px; }
+  input, select, textarea { font-size: 16px; }
+}
+
+/* The signature element: a red-pen correction mark on graded answers */
+.grade-mark {
+  position: relative;
+  margin-top: 12px;
+  padding: 10px 12px 10px 34px;
+  border-radius: 3px;
+  font-size: 14px;
+}
+.grade-mark::before {
+  content: "";
+  position: absolute;
+  left: 8px; top: 10px;
+  width: 18px; height: 18px;
+  border-radius: 50%;
+}
+.grade-mark.correct { background: #EAF5EE; color: var(--correct-green); }
+.grade-mark.correct::before { border: 2.5px solid var(--correct-green); border-top: none; border-right: none; transform: rotate(-45deg) translate(-2px,-3px); }
+.grade-mark.incorrect { background: #FBECEA; color: var(--margin-red); }
+.grade-mark.incorrect::before { border: 2.5px solid var(--margin-red); border-radius: 0; }
+.grade-mark.pending { background: #FBF3E3; color: #8A6414; }
+.grade-mark.pending::before { border: 2.5px dashed #8A6414; }
+
+.badge-review {
+  display: inline-block;
+  font-size: 11px;
+  border: 1px solid #8A6414;
+  color: #8A6414;
+  padding: 2px 7px;
+  border-radius: 10px;
+  margin-left: 8px;
+}

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Notebook — Home Tutor</title>
+<link rel="manifest" href="manifest.json" />
+<link rel="icon" href="icon-192.png" />
+<link rel="apple-touch-icon" href="icon-192.png" />
+<meta name="theme-color" content="#1F2A44" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<link rel="stylesheet" href="styles.css" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/tesseract.js/5.0.4/tesseract.min.js"></script>
+</head>
+<body>
+
+<div id="protocol-warning" style="display:none; background:#C24C3D; color:white; padding:14px 20px; font-family:sans-serif; font-size:15px; text-align:center;">
+  ⚠️ This page was opened directly as a file. It needs to run through the server.
+  Close this tab, in a terminal run <code>npm start</code> inside the <code>backend</code> folder,
+  then open <strong>http://localhost:3000</strong> in your browser.
+</div>
+<script>
+  if (window.location.protocol === "file:") {
+    document.getElementById("protocol-warning").style.display = "block";
+  }
+</script>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <span class="ruled-mark">Notebook</span>
+    <span class="masthead-sub">a home tutor, on your terms</span>
+  </div>
+</header>
+
+<main class="page">
+
+  <!-- ===================== PARENT: PROFILE SETUP ===================== -->
+  <section id="view-profiles" class="view">
+    <div style="text-align:right"><button class="btn-link" id="open-dashboard">Progress &amp; backup &rarr;</button></div>
+    <h1 class="page-title">Whose notebook is this?</h1>
+    <p class="page-hint">Set up once per child. Board and grade decide what they'll be taught and tested on.</p>
+
+    <div id="profile-list" class="profile-grid"></div>
+
+    <form id="profile-form" class="card form-card">
+      <h2 class="card-title">Add a child</h2>
+      <label>Name
+        <input type="text" id="p-name" required placeholder="e.g. Aarav" />
+      </label>
+      <label>Board
+        <select id="p-board" required></select>
+      </label>
+      <label>Grade
+        <select id="p-grade" required></select>
+      </label>
+      <button type="submit" class="btn-primary">Add child</button>
+    </form>
+  </section>
+
+  <!-- ===================== KID: LEARN + ANSWER ===================== -->
+  <section id="view-learn" class="view" hidden>
+    <button class="btn-link" id="back-to-profiles">&larr; Switch child</button>
+    <h1 class="page-title" id="learn-heading">Today's chapter</h1>
+
+    <div class="card">
+      <h2 class="card-title">1. Bring in a chapter</h2>
+      <label>Subject
+        <select id="l-subject"></select>
+      </label>
+      <label>Paste the chapter text, or upload a photo of the page
+        <textarea id="l-chapter-text" rows="6" placeholder="Paste text here..."></textarea>
+      </label>
+      <input type="file" id="l-chapter-image" accept="image/*" />
+      <div id="l-ocr-status" class="status-line"></div>
+      <button id="l-generate" class="btn-primary">Generate today's questions</button>
+    </div>
+
+    <div id="quiz-area"></div>
+  </section>
+
+  <!-- ===================== PARENT: PROGRESS DASHBOARD ===================== -->
+  <section id="view-dashboard" class="view" hidden>
+    <button class="btn-link" id="back-from-dashboard">&larr; Back</button>
+    <h1 class="page-title">Progress &amp; backup</h1>
+    <div id="dashboard-content"></div>
+
+    <div class="card">
+      <h2 class="card-title">Google Drive backup</h2>
+      <p id="drive-status-line" class="status-line">Checking connection...</p>
+      <button id="drive-connect-btn" class="btn-primary" hidden>Connect Google Drive</button>
+      <div id="drive-controls" hidden>
+        <label>Keep backups for how many days?
+          <input type="number" id="drive-retention" min="1" value="30" />
+        </label>
+        <button id="drive-save-retention" class="btn-primary">Save</button>
+        <button id="drive-backup-now" class="btn-primary">Back up now</button>
+        <p id="drive-last-backup" class="status-line"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="syllabus.js"></script>
+<script src="storage.js"></script>
+<script src="drive.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

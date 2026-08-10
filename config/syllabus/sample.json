@@ -1,0 +1,47 @@
+{
+  "_comment": "Template only. Duplicate this structure per board. The engine is board-agnostic — it just reads whichever board/grade/subject/chapter tree is selected. Populate real chapters as you build out content.",
+  "boards": {
+    "maharashtra_state_board": {
+      "label": "Maharashtra State Board (Pune)",
+      "grades": {
+        "5": {
+          "subjects": {
+            "mathematics": {
+              "chapters": [
+                { "id": "mh_g5_math_ch1", "title": "Add and subtract large numbers" }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "cbse": {
+      "label": "CBSE",
+      "grades": {
+        "5": {
+          "subjects": {
+            "mathematics": {
+              "chapters": [
+                { "id": "cbse_g5_math_ch1", "title": "The Fish Tale (numbers)" }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "icse": {
+      "label": "ICSE",
+      "grades": {
+        "5": {
+          "subjects": {
+            "mathematics": {
+              "chapters": [
+                { "id": "icse_g5_math_ch1", "title": "Number System" }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
