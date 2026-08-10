@@ -1,16 +1,89 @@
 {
-  "_comment": "Template only. Duplicate this structure per board. The engine is board-agnostic — it just reads whichever board/grade/subject/chapter tree is selected. Populate real chapters as you build out content.",
+  "_comment": "Board/grade/subject list used to fill the dropdowns when adding a child. Subject names here are generic defaults, not verified against each board's official syllabus documents — rename freely by editing this file. This list does NOT need real chapters: chapter content comes from what your child pastes or photographs each day inside the app.",
   "boards": {
     "maharashtra_state_board": {
       "label": "Maharashtra State Board (Pune)",
       "grades": {
+        "1": {
+          "subjects": {
+            "Mathematics": {},
+            "English": {},
+            "EVS": {}
+          }
+        },
+        "2": {
+          "subjects": {
+            "Mathematics": {},
+            "English": {},
+            "EVS": {}
+          }
+        },
+        "3": {
+          "subjects": {
+            "Mathematics": {},
+            "English": {},
+            "EVS": {}
+          }
+        },
+        "4": {
+          "subjects": {
+            "Mathematics": {},
+            "English": {},
+            "EVS": {}
+          }
+        },
         "5": {
           "subjects": {
-            "mathematics": {
-              "chapters": [
-                { "id": "mh_g5_math_ch1", "title": "Add and subtract large numbers" }
-              ]
-            }
+            "Mathematics": {},
+            "Science": {},
+            "English": {},
+            "Social Studies": {},
+            "Second Language": {}
+          }
+        },
+        "6": {
+          "subjects": {
+            "Mathematics": {},
+            "Science": {},
+            "English": {},
+            "Social Studies": {},
+            "Second Language": {}
+          }
+        },
+        "7": {
+          "subjects": {
+            "Mathematics": {},
+            "Science": {},
+            "English": {},
+            "Social Studies": {},
+            "Second Language": {}
+          }
+        },
+        "8": {
+          "subjects": {
+            "Mathematics": {},
+            "Science": {},
+            "English": {},
+            "Social Studies": {},
+            "Second Language": {}
+          }
+        },
+        "9": {
+          "subjects": {
+            "Mathematics": {},
+            "Science": {},
+            "English": {},
+            "Social Studies": {},
+            "Second Language": {}
+          }
+        },
+        "10": {
+          "subjects": {
+            "Mathematics": {},
+            "Science": {},
+            "English": {},
+            "Social Studies": {},
+            "Second Language": {}
           }
         }
       }
@@ -18,13 +91,86 @@
     "cbse": {
       "label": "CBSE",
       "grades": {
+        "1": {
+          "subjects": {
+            "Mathematics": {},
+            "English": {},
+            "EVS": {}
+          }
+        },
+        "2": {
+          "subjects": {
+            "Mathematics": {},
+            "English": {},
+            "EVS": {}
+          }
+        },
+        "3": {
+          "subjects": {
+            "Mathematics": {},
+            "English": {},
+            "EVS": {}
+          }
+        },
+        "4": {
+          "subjects": {
+            "Mathematics": {},
+            "English": {},
+            "EVS": {}
+          }
+        },
         "5": {
           "subjects": {
-            "mathematics": {
-              "chapters": [
-                { "id": "cbse_g5_math_ch1", "title": "The Fish Tale (numbers)" }
-              ]
-            }
+            "Mathematics": {},
+            "Science": {},
+            "English": {},
+            "Social Studies": {},
+            "Second Language": {}
+          }
+        },
+        "6": {
+          "subjects": {
+            "Mathematics": {},
+            "Science": {},
+            "English": {},
+            "Social Studies": {},
+            "Second Language": {}
+          }
+        },
+        "7": {
+          "subjects": {
+            "Mathematics": {},
+            "Science": {},
+            "English": {},
+            "Social Studies": {},
+            "Second Language": {}
+          }
+        },
+        "8": {
+          "subjects": {
+            "Mathematics": {},
+            "Science": {},
+            "English": {},
+            "Social Studies": {},
+            "Second Language": {}
+          }
+        },
+        "9": {
+          "subjects": {
+            "Mathematics": {},
+            "Science": {},
+            "English": {},
+            "Social Studies": {},
+            "Second Language": {}
+          }
+        },
+        "10": {
+          "subjects": {
+            "Mathematics": {},
+            "Science": {},
+            "English": {},
+            "Social Studies": {},
+            "Second Language": {}
           }
         }
       }
@@ -32,13 +178,86 @@
     "icse": {
       "label": "ICSE",
       "grades": {
+        "1": {
+          "subjects": {
+            "Mathematics": {},
+            "English": {},
+            "EVS": {}
+          }
+        },
+        "2": {
+          "subjects": {
+            "Mathematics": {},
+            "English": {},
+            "EVS": {}
+          }
+        },
+        "3": {
+          "subjects": {
+            "Mathematics": {},
+            "English": {},
+            "EVS": {}
+          }
+        },
+        "4": {
+          "subjects": {
+            "Mathematics": {},
+            "English": {},
+            "EVS": {}
+          }
+        },
         "5": {
           "subjects": {
-            "mathematics": {
-              "chapters": [
-                { "id": "icse_g5_math_ch1", "title": "Number System" }
-              ]
-            }
+            "Mathematics": {},
+            "Science": {},
+            "English": {},
+            "Social Studies": {},
+            "Second Language": {}
+          }
+        },
+        "6": {
+          "subjects": {
+            "Mathematics": {},
+            "Science": {},
+            "English": {},
+            "Social Studies": {},
+            "Second Language": {}
+          }
+        },
+        "7": {
+          "subjects": {
+            "Mathematics": {},
+            "Science": {},
+            "English": {},
+            "Social Studies": {},
+            "Second Language": {}
+          }
+        },
+        "8": {
+          "subjects": {
+            "Mathematics": {},
+            "Science": {},
+            "English": {},
+            "Social Studies": {},
+            "Second Language": {}
+          }
+        },
+        "9": {
+          "subjects": {
+            "Mathematics": {},
+            "Science": {},
+            "English": {},
+            "Social Studies": {},
+            "Second Language": {}
+          }
+        },
+        "10": {
+          "subjects": {
+            "Mathematics": {},
+            "Science": {},
+            "English": {},
+            "Social Studies": {},
+            "Second Language": {}
           }
         }
       }
